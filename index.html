@@ -12,27 +12,71 @@
   <style>
     .attribution { font-size: 11px; text-align: center; }
     .attribution a { color: hsl(228, 45%, 44%); }
+     body{ background-color:  hsl(0, 0%, 100%); box-sizing: border-box; margin: 0;}
+     section{ display: grid; grid-template-columns: repeat(4, 250px) ; grid-template-rows: repeat(8, 80px); gap: 5%; margin-top: 5%; margin-bottom: 5%; justify-content: center;}
+     .box_1{ padding: 5%;border-radius: 3%; grid-column: 1/2; grid-row:1/4 ;background-color:hsl(31, 66%, 93%) ; overflow: hidden; }
+     .box_1 img{ height: 30%; }
+     .box_2 img{ height: 20%; }
+     .box_3 img{ height: 40%; }
+     .box_4 img{ height: 30%; }
+     .box_5 img{ height: 7%; }
+     .box_6 img{ height: 40%; }
+     .box_7 img{ height: 60%; }
+     .box_2{ padding: 5%;border-radius: 3%; color: white; grid-column: 2/4; grid-row:1/3 ;background-color: hsl(256, 67%, 59%) ;overflow: hidden;}
+     .box_3{ padding: 5%;border-radius: 3%; grid-column: 4/5; grid-row:1/6 ;background-color: hsl(254, 88%, 90%);overflow: hidden;}
+     .box_4{ padding: 5%; border-radius: 3%;grid-column: 1/2; grid-row:4/9 ;background-color: hsl(39, 100%, 71%);overflow: hidden;}
+     .box_5{ padding: 5%;border-radius: 3%; grid-column: 2/3; grid-row:3/9 ;background-color: hsl(0, 0%, 100%); overflow: hidden;}
+     .box_6{ padding: 5%;border-radius: 3%; grid-column: 3/4; grid-row:3/6 ;background-color: hsl(39, 100%, 71%);overflow: hidden;}
+     .box_7{ padding: 5%;border-radius: 3%;color:white; display: flex; grid-column: 3/5; grid-row:6/9 ;background-color: hsl(256, 67%, 59%) ;overflow: hidden;}
+     @media(max-width: 500px){
+      section{
+        display: flex;
+        flex-direction: column;
+        gap: 20%;
+        margin-left: 0;
+        justify-content: space-between;
+      }}
+
   </style>
 </head>
 <body>
-
-  Social Media 10x Faster with AI
-  Over 4,000 5-star reviews
-
-  Manage multiple accounts and platforms.
-
-  Maintain a consistent posting schedule.
-
-  Schedule to social media.
-  Optimize post timings to publish content at the perfect time for your audience.
-  
-  Grow followers with non-stop content.
-
-  >56% faster audience growth
-  
-  Create and schedule content quicker.
-
-  Write your content using AI.
+    <section>
+      <div class="box_1">
+        <h2>Create and schedule content quicker.</h2>
+        <img src="assets/images/illustration-create-post.webp" alt="">
+      </div>
+      <div class="box_2">
+        <h1>Social Media 10x Faster with AI</h1>
+        <img src="assets/images/illustration-five-stars.webp" alt="">
+        <p>Over 4,000 5-star reviews</p>
+      </div>
+      <div class="box_3">
+        <h3>Schedule to social media.</h3>
+        <img src="assets/images/illustration-schedule-posts.webp" alt="">
+        <p> Optimize post timings to publish content at the perfect time for your audience.</p>
+      </div>
+      <div class="box_4">
+        <h2>Write your content using AI.</h2>
+        <img src="assets/images/illustration-ai-content.webp" alt="">
+      </div>
+      <div class="box_5">
+        <img src="assets/images/illustration-multiple-platforms.webp" alt="">
+        <h2>Manage multiple accounts and platforms.</h2>
+        <span>>56%</span>
+        <p>aster audience growth</p>
+        <img src="assets/images/illustration-audience-growth.webp" alt="">
+      </div>
+      <div class="box_6">
+        <p> Maintain a consistent posting schedule. </p>
+        <img src="assets/images/illustration-consistent-schedule.webp" alt="">
+      </div>
+      
+      <div class="box_7">
+      <img src="assets/images/illustration-grow-followers.webp" alt="">
+      <h2>Grow followers with non-stop content.</h2>
+      </div>
+    
+  </section>
   
 </body>
 </html>
